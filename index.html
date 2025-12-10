@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coffee Website - Max Width</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Internal CSS Example -->
+  <style>
+    .visually-hidden {
+      position: absolute !important;
+      width: 1px; height: 1px;
+      overflow: hidden;
+      clip: rect(1px, 1px, 1px, 1px);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="wrapper">
+
+    <!-- Header -->
+    <header class="site-header">
+      <div class="brand">
+        <div class="logo">☕</div>
+        <div>
+          <div class="site-title">Daily Roasters</div>
+          <div class="site-sub">Freshly Roasted Coffee</div>
+        </div>
+      </div>
+
+      <nav class="main-nav">
+        <a href="#">Home</a>
+        <a href="#categories">Menu</a>
+        <a href="#blogs">Blog</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-inner">
+        <h1>Freshly Roasted <span class="accent">COFFEE</span></h1>
+        <p class="lead">Single origin beans, roasted weekly.</p>
+        <a class="btn-primary" href="#categories">Shop Now</a>
+      </div>
+
+      <svg class="hero-wave" viewBox="0 0 1440 120">
+        <path d="M0,80 C200,0 400,160 720,120 C1040,80 1240,0 1440,80 L1440 120 0 120 Z"></path>
+      </svg>
+    </section>
+
+    <!-- Categories -->
+    <section id="categories" class="section pad">
+      <h2 class="section-title">Top Categories</h2>
+
+      <div class="categories">
+        <article class="card cat-card">
+          <img src="https://images.unsplash.com/photo-1509048620786-6e6f1e3c6f4b?q=80&w=600" alt="Coffee Mocha">
+          <h3>Coffee Mocha</h3>
+          <a class="small-btn">View More</a>
+        </article>
+
+        <article class="card cat-card">
+          <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?q=80&w=600" alt="Espresso">
+          <h3>Espresso Americano</h3>
+          <a class="small-btn">View More</a>
+        </article>
+
+        <article class="card cat-card">
+          <img src="https://images.unsplash.com/photo-1521305916504-4a1121188589?q=80&w=600" alt="Cappuccino">
+          <h3>Cappuccino</h3>
+          <a class="small-btn">View More</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="section pad products">
+      <h2 class="section-title">Top Milk Shakes</h2>
+
+      <div class="product-grid">
+
+        <article class="product-card">
+          <div class="badge">20% OFF</div>
+          <img src="https://images.unsplash.com/photo-1599785209790-d3f3f7ad5b2a?q=80&w=600" alt="">
+          <h3>Mocha Shake</h3>
+          <p class="price">$20.00</p>
+          <div class="card-actions">
+            <button class="btn-outline">Buy Now</button>
+            <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="badge">New</div>
+          <img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?q=80&w=600" alt="">
+          <h3>Lavender Shake</h3>
+          <p class="price">$20.00</p>
+          <div class="card-actions">
+            <button class="btn-outline">Buy Now</button>
+            <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="badge">Best</div>
+          <img src="https://images.unsplash.com/photo-1582719478250-9b8b9e0f9b04?q=80&w=600" alt="">
+          <h3>Caramel Shake</h3>
+          <p class="price">$20.00</p>
+          <div class="card-actions">
+            <button class="btn-outline">Buy Now</button>
+            <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Blogs -->
+    <section id="blogs" class="section pad">
+      <h2 class="section-title">Latest Blogs</h2>
+
+      <div class="blog-row">
+        <article class="blog-card">
+          <img src="https://images.unsplash.com/photo-1511918984145-48de785d4c4b?q=80&w=600" alt="">
+          <h4>Coffee Connoisseur</h4>
+          <p>Learn how to taste notes and aromas.</p>
+        </article>
+
+        <article class="blog-card">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=600" alt="">
+          <h4>Behind the Roaster</h4>
+          <p>What goes into a small-batch roast.</p>
+        </article>
+
+        <article class="blog-card">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=600" alt="">
+          <h4>Latte Art 101</h4>
+          <p>Tips for creating latte designs.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <h5>Products</h5>
+          <ul class="plain-list">
+            <li>Shoes</li><li>New In</li><li>Weekly Pick</li>
+          </ul>
+        </div>
+
+        <div>
+          <h5>Company</h5>
+          <ul class="plain-list">
+            <li>About Us</li><li>Contact</li><li>Support</li>
+          </ul>
+        </div>
+
+        <div>
+          <h5>Follow Us</h5>
+          <div class="socials">
+            <a><i class="fab fa-instagram"></i></a>
+            <a><i class="fab fa-facebook"></i></a>
+            <a><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="copyright">
+        © <span id="year"></span> Daily Roasters
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
